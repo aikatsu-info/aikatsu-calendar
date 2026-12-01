@@ -6654,5 +6654,42 @@
     "detail": "『アイカツ！アンコール』公式サイトのNEWS欄で、『アイカツスターズ！』のアイドルたちの登場を予告する紹介動画が公開されました。",
     "src": "アイカツ！アンコール公式サイト",
     "url": "https://dcd.aikatsu.com/encore/"
+  },
+  {
+    "id": "20261201-01",
+    "cat": "event",
+    "published": "2026-12-01",
+    "addedAt": "2026-12-01",
+    "eventDate": "2026-12-11",
+    "eventLabel": "12月11日(金) 開催開始（〜2027年2月28日）",
+    "title": "JOYSOUNDコラボキャンペーン開催開始",
+    "detail": "『アイカツスターズ！ ～星々のProgress～』とカラオケのJOYSOUNDのコラボキャンペーンが開始。東京・大阪にコラボルームが登場し、対象56店舗でオリジナルノベルティ付きドリンクを提供、スタンプ5つ集めると抽選で景品が当たる。",
+    "src": "アイカツ！ポータル",
+    "url": "https://www.aikatsu.net/portal/topics/topics.php?id=29360"
+  },
+  {
+    "id": "20261201-02",
+    "cat": "event",
+    "published": "2026-12-01",
+    "addedAt": "2026-12-01",
+    "eventDate": "2027-02-28",
+    "eventLabel": "2027年2月28日(日) 開催終了",
+    "title": "JOYSOUNDコラボキャンペーン開催終了",
+    "detail": "『アイカツスターズ！ ～星々のProgress～』とJOYSOUNDのコラボキャンペーンの最終日。終了時刻は各店舗の営業時間に準じる。",
+    "src": "アイカツ！ポータル",
+    "url": "https://www.aikatsu.net/portal/topics/topics.php?id=29360"
+  },
+  {
+    "id": "20261201-03",
+    "cat": "goods",
+    "subcat": "gashapon",
+    "published": "2026-12-01",
+    "addedAt": "2026-12-01",
+    "eventDate": "2026-12-21",
+    "eventLabel": "2026年12月第4週 発売",
+    "title": "ガシャポン「アイカツ！ めじるしアクセサリー～Cute Collection～」発売",
+    "detail": "アイカツ！のキュートタイプの衣装とアイカツ！カードを組み込んだめじるしアクセサリー全9種。1回400円（税込）。対象年齢15才以上。",
+    "src": "gashapon.jp「アイカツ」商品検索結果",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770140644000"
   }
 ]
