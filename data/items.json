@@ -7480,5 +7480,29 @@
     "detail": "アニメ「アイカツ！シリーズ」の映像および画像を無断で使用したイベントやグッズ販売、インターネットへの投稿が確認されているとして、公式が注意を呼びかけ。権利侵害には必要に応じて適切に対応するとのこと。",
     "src": "アイカツ！ポータル",
     "url": "https://www.aikatsu.net/portal/topics/topics.php?id=29951"
+  },
+  {
+    "id": "20261207-03",
+    "cat": "goods",
+    "published": "2026-09-23",
+    "addedAt": "2026-12-07",
+    "eventDate": "2026-12-26",
+    "eventLabel": "12月26日(土) 発売",
+    "title": "バトルスピリッツ「コラボブースター アイカツ！ 新たなる煌めき」発売",
+    "detail": "トレーディングカードゲーム「バトルスピリッツ」の新フォーマット『スタンダード』コラボ第2弾として『アイカツ！』が参戦。型番[26RCB02]、1BOX16パック入り、全81種（Xレア12種・Mレア12種・レア24種・コモン33種）。",
+    "src": "Battle Spirits公式サイト",
+    "url": "https://www.battlespirits.com/product/booster/booster-26rcb02.php"
+  },
+  {
+    "id": "20261207-04",
+    "cat": "goods",
+    "published": "2026-09-23",
+    "addedAt": "2026-12-07",
+    "eventDate": "2026-12-26",
+    "eventLabel": "12月26日(土) 発売",
+    "title": "バトルスピリッツ「コラボスターター アイカツ！ スタンダードステージ！」発売",
+    "detail": "トレーディングカードゲーム「バトルスピリッツ」の『アイカツ！』コラボスターターデッキ。型番[26RSD12]。コラボブースター「新たなる煌めき」と同時発売。",
+    "src": "Battle Spirits公式サイト",
+    "url": "https://www.battlespirits.com/product/starter/starter-26rsd12.php"
   }
 ]
