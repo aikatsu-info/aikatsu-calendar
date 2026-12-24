@@ -8073,5 +8073,48 @@
     "detail": "アイカツ！アンコール公式サイトで、1弾のハイスコアランキング最終結果ページが公開された。",
     "src": "アイカツ！アンコール公式サイト",
     "url": "https://dcd.aikatsu.com/encore/ranking/ranking.php?target=high_score_series&id=2"
+  },
+  {
+    "id": "20261224-01",
+    "cat": "goods",
+    "published": "2026-12-24",
+    "addedAt": "2026-12-24",
+    "eventDate": "2026-12-24",
+    "recur": null,
+    "eventLabel": "12月24日(木)17:00 予約受付開始（発送は2027年3月下旬予定）",
+    "title": "【予約】ガシャポン「アイカツ！アンコールクリアファイルコレクション」予約開始",
+    "detail": "ホログラム仕様のクリアファイル全8種。1回購入ごとにアイカツ！アンコールで使えるアイカツ！カードが1枚付属する。ガシャポンオンラインで12月24日17時〜1月20日23時59分に予約受付、発送は2027年3月下旬予定。1回400円（税込）。",
+    "src": "ガシャポンオンライン（ナムコパークス）",
+    "url": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_TOP_TAG/PRE_4582770140651.html",
+    "subcat": "gashapon",
+    "reservation": true
+  },
+  {
+    "id": "20261224-02",
+    "cat": "goods",
+    "published": "2026-12-24",
+    "addedAt": "2026-12-24",
+    "eventDate": "2027-01-20",
+    "recur": null,
+    "eventLabel": "1月20日(水)23:59 予約締切",
+    "title": "【予約】ガシャポン「アイカツ！アンコールクリアファイルコレクション」予約締切",
+    "detail": "ホログラム仕様のクリアファイル全8種。1回購入ごとにアイカツ！アンコールで使えるアイカツ！カードが1枚付属する。ガシャポンオンラインでの予約受付締切。発送は2027年3月下旬予定。1回400円（税込）。",
+    "src": "ガシャポンオンライン（ナムコパークス）",
+    "url": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_TOP_TAG/PRE_4582770140651.html",
+    "subcat": "gashapon",
+    "reservation": true
+  },
+  {
+    "id": "20261224-03",
+    "cat": "game",
+    "published": "2026-12-24",
+    "addedAt": "2026-12-24",
+    "eventDate": "2026-12-30",
+    "recur": null,
+    "eventLabel": "12月30日(水)〜 開催開始（アンコール2弾稼働終了まで）",
+    "title": "『アイカツ！アンコール』2弾 年末年始特別アイカツ！スタンプ開催開始",
+    "detail": "年越しを祝う期間限定のアイカツ！スタンプ。全て集めると限定のマイキャラパーツとキメポーズがもらえる。開催期間はアンコール2弾の稼働終了まで。",
+    "src": "アイカツ！アンコール公式サイト",
+    "url": "https://dcd.aikatsu.com/encore/news/024.php"
   }
 ]
