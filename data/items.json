@@ -8142,5 +8142,29 @@
     "detail": "『アイカツ！アンコール』2弾の年末年始イベントステージ「Happy new year! liveツアー」の開催終了日。",
     "src": "アイカツ！アンコール公式サイト",
     "url": "https://dcd.aikatsu.com/encore/news/011.php"
+  },
+  {
+    "id": "20261225-01",
+    "cat": "event",
+    "published": "2026-12-25",
+    "addedAt": "2026-12-25",
+    "eventDate": "2027-01-18",
+    "eventLabel": "2027年1月18日(月) 開催開始（〜2月7日）",
+    "title": "『アイカツスターズ！～星々のProgress～』×「BOTEJYU® Group」コラボ開催開始",
+    "detail": "新作映画『アイカツスターズ！ ～星々のProgress～』の公開を記念し、「BOTEJYU® Group」とのコラボキャンペーンを実施。作品イメージのコラボ限定フード・ドリンクメニューや購入特典、ムビチケ＆B2ポスタープレゼント、公式Xプレゼント企画などを展開。",
+    "src": "アイカツ！ポータル",
+    "url": "https://www.aikatsu.net/portal/topics/topics.php?id=30377"
+  },
+  {
+    "id": "20261225-02",
+    "cat": "event",
+    "published": "2026-12-25",
+    "addedAt": "2026-12-25",
+    "eventDate": "2027-02-07",
+    "eventLabel": "2027年2月7日(日) 開催終了",
+    "title": "『アイカツスターズ！～星々のProgress～』×「BOTEJYU® Group」コラボ開催終了",
+    "detail": "新作映画『アイカツスターズ！ ～星々のProgress～』の公開記念として実施されていた「BOTEJYU® Group」とのコラボキャンペーンの最終日。",
+    "src": "アイカツ！ポータル",
+    "url": "https://www.aikatsu.net/portal/topics/topics.php?id=30377"
   }
 ]
