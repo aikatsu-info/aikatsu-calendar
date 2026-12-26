@@ -8166,5 +8166,31 @@
     "detail": "新作映画『アイカツスターズ！ ～星々のProgress～』の公開記念として実施されていた「BOTEJYU® Group」とのコラボキャンペーンの最終日。",
     "src": "アイカツ！ポータル",
     "url": "https://www.aikatsu.net/portal/topics/topics.php?id=30377"
+  },
+  {
+    "id": "20261226-01",
+    "cat": "event",
+    "published": "2026-12-25",
+    "addedAt": "2026-12-26",
+    "eventDate": "2026-12-19",
+    "recur": null,
+    "eventLabel": "12月19日(土) 開催開始（〜2027年1月11日）",
+    "title": "『アイカツスターズ！～星々のProgress～』Winter Boa Styleフェア開催開始",
+    "detail": "全国のアニメイト店舗・アニメイト通販・ムービック通販にて実施。対象商品を予約・購入するとオリジナルブロマイドがもらえるほか、冬の装いのキャラクターを描いた新規イラスト商品がムービックから発売。",
+    "src": "アイカツ！ポータル",
+    "url": "https://www.aikatsu.net/portal/topics/topics.php?id=30372"
+  },
+  {
+    "id": "20261226-02",
+    "cat": "event",
+    "published": "2026-12-25",
+    "addedAt": "2026-12-26",
+    "eventDate": "2027-01-11",
+    "recur": null,
+    "eventLabel": "1月11日(月・祝) 開催終了",
+    "title": "『アイカツスターズ！～星々のProgress～』Winter Boa Styleフェア開催終了",
+    "detail": "アニメイト店舗・アニメイト通販・ムービック通販で実施されていたWinter Boa Styleフェアの最終日。",
+    "src": "アイカツ！ポータル",
+    "url": "https://www.aikatsu.net/portal/topics/topics.php?id=30372"
   }
 ]
