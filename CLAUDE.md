@@ -44,6 +44,24 @@
   - **p-bandai.jp の商品ページ（`p-bandai.jp/item/item-xxxxxxx/`）はボット検知（stclab botmanager）で弾かれ、ブラウザ・WebFetchどちらでもアクセス不可**（`restriction.p-bandai.jp` にリダイレクトされ `AccessDenied`）。回避策は取らない。p-bandai.jp の商品は基本的に https://www.aikatsu.net/portal/topics/ （アイカツ！ポータルのニュース記事）でも同時告知されており、そちらは通常通りアクセスできて商品名・価格・種類数・予約期間などの詳細が載っているので、そちらを情報源にする。
 - 2026-09-14以降、**X @aikatsu_dcd（アイカツ！アンコール公式）のHP更新通知ポストから追加する場合**、`src`・`url` は投稿（X上のポスト）ではなく **公式サイト https://dcd.aikatsu.com/encore/** を指すようにする（`src:"アイカツ！アンコール公式サイト"`, `url:"https://dcd.aikatsu.com/encore/"`）。HP更新の実体は公式サイト側にあり、ポストはその告知に過ぎないため。
 
+## 重複登録の防止（重要 — 定期巡回・手動追加の両方で必須）
+
+2026-12〜2027-01に、定期巡回（自動更新）が既存項目と同じ告知を別のurl・別の表記で再登録する事故が多発した（例: 「酒落CAFE」と「洒落CAFE」の表記ゆれ、`.../category/GASHAPON_TOP_TAG/PRE_xxx.html` と `.../item/PRE_xxx.html` のurl違い、ニュースサイト経由の同一告知など。2027-01-01に16件を削除）。新しい項目を追加する前に、**候補1件ずつ必ず** `data/items.json` を検索して既存項目と突き合わせること。
+
+- 次のいずれかに当てはまれば重複とみなし、新規項目を作らない:
+  1. url が一致する。パスやクエリが違っても、JANコード・商品コード・記事ID（`topics.php?id=`、`news/NNN.php` 等）が同じなら一致とみなす。
+  2. eventDate（または開始/終了日）が同じで、title・detail に同じ商品名・イベント名・コラボ先・会場名が含まれる。表記ゆれ（洒落/酒落、BOTEJYU/ぼてぢゅう、全角/半角、『』「」の有無、「予約開始」/「予約受付開始」、「開催」/「開催開始」など）は同一視する。
+  3. 情報源（url・src）が違っても、同じ商品の同じ予約期間・発売日、同じイベントの同じ日付・会場を伝える告知である。情報源が違うだけでは新規扱いにしない。
+- 確認方法: 特徴的なキーワード（商品名・イベント名・コラボ先・会場名の一部を2〜3種類、表記ゆれしそうな語は短い部分文字列で）とJANコード/商品コード/記事IDで `grep -n` し、ヒットした既存項目の eventDate・title・detail を見比べる。
+- 重複だった場合: 新規項目は作らず、既存項目に無い有用な情報（価格・時刻・会場・賞品内容など）があれば既存項目の `detail` に追記するだけにする（id・title・eventDate・url・published は変えない）。`aikatsu_calendar.html` と `data/items.json` の両方を更新する。
+- 開始/終了（予約開始/締切）のペアは、片方だけ既存でも重複とみなし、欠けている側だけを追加する。
+- 同じ実行内で追加する項目同士も重複していないか確認する。
+- commit 前に、今回追加した項目と同じ eventDate を持つ既存項目を一覧表示して最終確認する:
+  ```
+  python3 -c "import json;j=json.load(open('data/items.json'));d='YYYY-MM-DD';[print(n['id'],n['title'],'<->',o['id'],o['title']) for n in j if n.get('addedAt')==d for o in j if o is not n and o.get('eventDate') and o.get('eventDate')==n.get('eventDate')]"
+  ```
+- 判断に迷ったら追加しない（安全側）。新着0件でも問題ない。
+
 ## url フィールドの有効性確認ルール（重要 — リンク切れ再発防止）
 
 2026-09-17に、スクリーンショット中で途中まで見えていたURL（`aikatsu.net/portal/stars10/`）を推測で補完して登録した結果、実際の正しいパスは `stars10th/` で404になる事故が発生した。再発防止のため、新規エントリの `url` を確定する際は以下を守る。
